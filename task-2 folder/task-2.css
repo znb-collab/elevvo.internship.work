@@ -1,0 +1,91 @@
+* {
+    box-sizing: border-box;
+  }
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+  form {
+    background: #1e2a38;
+    padding: 30px 40px;
+    border-radius: 12px;
+    max-width: 420px;
+    width: 100%;
+    box-shadow: 0 0 20px rgba(44, 83, 100, 0.8);
+    color: #e9f0f7;
+  }
+  form h2 {
+    margin-top: 0;
+    margin-bottom: 24px;
+    font-weight: 700;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+    text-align: center;
+    color: #69c0ff;
+  }
+  label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+  input[type="text"],
+  input[type="email"],
+  textarea {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border: 2px solid #3a4a63;
+    border-radius: 8px;
+    background: #273746;
+    color: #cbd6e5;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+    resize: vertical;
+    min-height: 40px;
+  }
+  input[type="text"]:focus,
+  input[type="email"]:focus,
+  textarea:focus {
+    outline: none;
+    border-color: #69c0ff;
+    background: #34495e;
+  }
+  textarea {
+    min-height: 100px;
+  }
+  .error-message {
+    color: #ff6b6b;
+    font-size: 0.85rem;
+    margin-top: -12px;
+    margin-bottom: 14px;
+    display: none;
+  }
+  button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #69c1ffc5;
+    color: #1e2a38;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(105, 192, 255, 0.5);
+    transition: background 0.3s ease;
+  }
+  button:hover {
+    background: #4da6ff;
+  }
+  @media (max-width: 480px) {
+    form {
+      padding: 24px 28px;
+      max-width: 95vw;
+    }
+  }
